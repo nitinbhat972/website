@@ -49,6 +49,18 @@ body {
     font-variant-ligatures: common-ligatures contextual;
 }
 
+.prose :not(pre) > code::before,
+.prose :not(pre) > code::after {
+    content: none;
+}
+
+.prose :not(pre) > code {
+    border: 0.0625rem solid var(--color-zinc-800);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-zinc-900);
+    padding: 0.125rem 0.25rem;
+}
+
 pre.astro-code {
     background-color: var(--color-zinc-950) !important;
     border: 0.0625rem solid var(--color-zinc-800);
