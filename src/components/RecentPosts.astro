@@ -43,12 +43,10 @@ const recentPosts = (
                                 </h3>
                                 <div class="flex items-center gap-2 font-mono text-xs text-zinc-500 shrink-0">
                                     <span>{formattedDate}</span>
-                                    {post.data.readTime && (
-                                        <>
-                                            <span>•</span>
-                                            <span>{post.data.readTime}</span>
-                                        </>
-                                    )}
+                                    <>
+                                        <span>•</span>
+                                        <span>{post.data.readTime}</span>
+                                    </>
                                 </div>
                             </div>
                             <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
